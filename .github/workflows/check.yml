@@ -9,6 +9,10 @@ jobs:
   check:
     runs-on: ubuntu-latest
 
+    concurrency:
+      group: ${{ github.workflow }}-check
+      cancel-in-progress: false
+
     permissions:
       contents: read
       issues: write
@@ -25,19 +29,27 @@ jobs:
 
       - name: Create issues
         run: |
-          # Get the JSON string from the previous step's output
-          VERSIONS_JSON='${{ steps.get-versions.outputs.versions }}'
-
           # Check if the JSON is valid and not empty
           if [ -z "$VERSIONS_JSON" ] || [ "$VERSIONS_JSON" = "null" ]; then
             echo "No versions to process."
             exit 0
           fi
 
+          existing_issues=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/issues?state=all&per_page=100" \
+            --jq '[.[][] | select(.pull_request == null) | .title]')
+
           # Use jq to parse the JSON and loop through each item
           jq -r '.[]' <<< "$VERSIONS_JSON" | while read -r version; do
+            title="Webtrees Version $version"
+            if jq -e --arg title "$title" 'index($title) != null' <<< "$existing_issues" > /dev/null; then
+              echo "Issue already exists: $title"
+              continue
+            fi
+
             echo "Creating issue for version: $version"
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "Webtrees Version $version" --body "Please update 'dev/versions.json' to include version $version. Run the Build action when ready to build and push the new image."
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "Please update 'dev/versions.json' to include version $version. Run the Build action when ready to build and push the new image."
+            existing_issues=$(jq --arg title "$title" '. + [$title]' <<< "$existing_issues")
           done
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSIONS_JSON: ${{ steps.get-versions.outputs.versions }}
