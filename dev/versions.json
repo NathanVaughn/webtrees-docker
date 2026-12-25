@@ -1,15 +1,23 @@
 [
     {
-        "version": "2.2.6",
+        "version": "2.2.7",
         "php": "8.4.29",
         "upgrade_patch": 2,
-        "created": "2026-04-29T10:11:35Z",
+        "created": "2026-12-24T10:20:27Z",
         "prerelease": false,
         "extra_tags": [
             "2.2",
             "2",
             "latest"
         ]
+    },
+    {
+        "version": "2.2.6",
+        "php": "8.4.29",
+        "upgrade_patch": 2,
+        "created": "2026-04-29T10:11:35Z",
+        "prerelease": false,
+        "extra_tags": []
     },
     {
         "version": "2.2.5",
