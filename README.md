@@ -19,7 +19,7 @@ Users should update immediately update to one of the following tags pushed on or
 - `2.1`
 - `2.1.27`
 - `2.2`
-- `2.2.6`
+- `2.2.7`
 - `latest`
 
 These tags have been updated to address PHP vulnerabilities known as "[PHP2Shell](https://www.php2shell.com/)".
