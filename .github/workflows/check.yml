@@ -35,8 +35,8 @@ jobs:
             exit 0
           fi
 
-          existing_issues=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/issues?state=all&per_page=100" \
-            --jq '[.[][] | select(.pull_request == null) | .title]')
+          existing_issues=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/issues?state=all&per_page=100" |
+            jq '[.[][] | select(.pull_request == null) | .title]')
 
           # Use jq to parse the JSON and loop through each item
           jq -r '.[]' <<< "$VERSIONS_JSON" | while read -r version; do
