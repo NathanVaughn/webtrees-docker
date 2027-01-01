@@ -41,7 +41,6 @@ def bake_file(version: str, testing: bool) -> dict:
         "args": {
             "WEBTREES_VERSION": version,
             "PHP_VERSION": version_info["php"],
-            "UPGRADE_PATCH_VERSION": str(version_info["upgrade_patch"]),
         },
         "tags": tags,
     }

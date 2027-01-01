@@ -20,7 +20,6 @@ RUN apt-get update \
     libzip-dev \
     postgresql-client \
     mariadb-client \
-    patch \
     python3 \
     unzip \
     --no-install-recommends \
@@ -30,23 +29,26 @@ RUN apt-get update \
 RUN pecl install imagick \
  && docker-php-ext-enable imagick \
  && docker-php-ext-configure gd --with-freetype --with-jpeg \
- && docker-php-ext-install -j"$(nproc)" pdo pdo_mysql pdo_pgsql zip intl gd exif opcache
+ && (php -r "exit(extension_loaded('PDO') ? 0 : 1);" || docker-php-ext-install -j"$(nproc)" pdo) \
+ && (php -r "exit(extension_loaded('Zend OPcache') ? 0 : 1);" || docker-php-ext-install -j"$(nproc)" opcache) \
+ && docker-php-ext-install -j"$(nproc)" pdo_mysql pdo_pgsql zip intl gd exif
 
 ARG WEBTREES_VERSION
-RUN curl -s -L https://github.com/fisharebest/webtrees/releases/download/${WEBTREES_VERSION}/webtrees-${WEBTREES_VERSION}.zip -o webtrees.zip \
+RUN curl -fsSL https://github.com/fisharebest/webtrees/releases/download/${WEBTREES_VERSION}/webtrees-${WEBTREES_VERSION}.zip -o webtrees.zip \
  && unzip -q webtrees.zip -d /var/www/ && rm webtrees.zip \
- && rm $WEBTREES_HOME/*.md
+ && rm -f $WEBTREES_HOME/*.md
 
 # Disable version update prompt. Webtrees should not be upgrading itself,
 # users should be using tagged container versions
-ARG UPGRADE_PATCH_VERSION
-COPY patches/UpgradeService${UPGRADE_PATCH_VERSION}.patch /UpgradeService.patch
-RUN patch app/Services/UpgradeService.php /UpgradeService.patch \
- && rm /UpgradeService.patch \
+# php -l checks the syntax of a PHP file
+COPY disable-updates.py /disable-updates.py
+RUN python3 /disable-updates.py app/Services/UpgradeService.php \
+ && php -l app/Services/UpgradeService.php \
+ && rm /disable-updates.py \
 # Delete file that caused email issues
 # https://www.webtrees.net/index.php/fr/forum/help-for-2-0/36616-email-error-after-update-to-2-0-21#89985
 # https://github.com/NathanVaughn/webtrees-docker/issues/88
- && rm vendor/egulias/email-validator/src/Validation/MessageIDValidation.php
+ && rm -f vendor/egulias/email-validator/src/Validation/MessageIDValidation.php
 
 # remove old apt stuff
 RUN apt-get purge gcc g++ make -y \

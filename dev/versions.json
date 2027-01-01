@@ -1,8 +1,17 @@
 [
     {
+        "version": "2.3.0-alpha.1",
+        "php": "8.5.14",
+        "created": "2026-12-31T12:55:53Z",
+        "prerelease": true,
+        "extra_tags": [
+            "2.3.0-alpha.1",
+            "latest-alpha"
+        ]
+    },
+    {
         "version": "2.2.9",
         "php": "8.4.29",
-        "upgrade_patch": 2,
         "created": "2026-12-31T12:39:10Z",
         "prerelease": false,
         "extra_tags": [
@@ -14,7 +23,6 @@
     {
         "version": "2.2.8",
         "php": "8.4.29",
-        "upgrade_patch": 2,
         "created": "2026-12-26T22:00:36Z",
         "prerelease": false,
         "extra_tags": []
@@ -22,7 +30,6 @@
     {
         "version": "2.2.7",
         "php": "8.4.29",
-        "upgrade_patch": 2,
         "created": "2026-12-24T10:20:27Z",
         "prerelease": false,
         "extra_tags": []
@@ -30,7 +37,6 @@
     {
         "version": "2.2.6",
         "php": "8.4.29",
-        "upgrade_patch": 2,
         "created": "2026-04-29T10:11:35Z",
         "prerelease": false,
         "extra_tags": []
@@ -38,7 +44,6 @@
     {
         "version": "2.2.5",
         "php": "8.4.29",
-        "upgrade_patch": 2,
         "created": "2026-01-13T07:16:00Z",
         "prerelease": false,
         "extra_tags": []
@@ -46,7 +51,6 @@
     {
         "version": "2.2.4",
         "php": "8.4.29",
-        "upgrade_patch": 2,
         "created": "2025-08-04T17:17:14Z",
         "prerelease": false,
         "extra_tags": []
@@ -54,7 +58,6 @@
     {
         "version": "2.2.3",
         "php": "8.4.29",
-        "upgrade_patch": 2,
         "created": "2025-07-30T12:09:02Z",
         "prerelease": false,
         "extra_tags": []
@@ -62,7 +65,6 @@
     {
         "version": "2.2.2",
         "php": "8.4.29",
-        "upgrade_patch": 2,
         "created": "2025-07-29T10:13:56Z",
         "prerelease": false,
         "extra_tags": []
@@ -70,7 +72,6 @@
     {
         "version": "2.2.1",
         "php": "8.4.29",
-        "upgrade_patch": 2,
         "created": "2024-11-30T15:11:53Z",
         "prerelease": false,
         "extra_tags": []
@@ -78,7 +79,6 @@
     {
         "version": "2.2.0",
         "php": "8.4.29",
-        "upgrade_patch": 2,
         "created": "2024-11-22T21:53:08Z",
         "prerelease": false,
         "extra_tags": []
@@ -86,7 +86,6 @@
     {
         "version": "2.1.29",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2026-12-31T12:37:40Z",
         "prerelease": false,
         "extra_tags": [
@@ -96,7 +95,6 @@
     {
         "version": "2.1.28",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2026-12-26T21:58:21Z",
         "prerelease": false,
         "extra_tags": []
@@ -104,7 +102,6 @@
     {
         "version": "2.1.27",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2026-04-29T10:22:07Z",
         "prerelease": false,
         "extra_tags": []
@@ -112,7 +109,6 @@
     {
         "version": "2.1.26",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2026-01-13T06:50:00Z",
         "prerelease": false,
         "extra_tags": []
@@ -120,7 +116,6 @@
     {
         "version": "2.1.25",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2025-08-04T17:42:09Z",
         "prerelease": false,
         "extra_tags": []
@@ -128,7 +123,6 @@
     {
         "version": "2.1.24",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2025-07-30T12:04:42Z",
         "prerelease": false,
         "extra_tags": []
@@ -136,7 +130,6 @@
     {
         "version": "2.1.23",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2025-07-29T10:24:58Z",
         "prerelease": false,
         "extra_tags": []
@@ -144,7 +137,6 @@
     {
         "version": "2.1.22",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2024-11-30T15:13:50Z",
         "prerelease": false,
         "extra_tags": []
@@ -152,7 +144,6 @@
     {
         "version": "2.1.21",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2024-11-22T21:43:55Z",
         "prerelease": false,
         "extra_tags": []
@@ -160,7 +151,6 @@
     {
         "version": "2.1.20",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2024-04-08T20:30:45Z",
         "prerelease": false,
         "extra_tags": []
@@ -168,7 +158,6 @@
     {
         "version": "2.1.19",
         "php": "8.2.37",
-        "upgrade_patch": 2,
         "created": "2024-03-19T13:33:20Z",
         "prerelease": false,
         "extra_tags": []
@@ -176,7 +165,6 @@
     {
         "version": "2.1.18",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2023-10-18T19:18:26Z",
         "prerelease": false,
         "extra_tags": []
@@ -184,7 +172,6 @@
     {
         "version": "2.1.17",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2023-07-14T08:29:58Z",
         "prerelease": false,
         "extra_tags": []
@@ -192,7 +179,6 @@
     {
         "version": "2.1.16",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2023-01-16T11:34:35Z",
         "prerelease": false,
         "extra_tags": []
@@ -200,7 +186,6 @@
     {
         "version": "2.1.15",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-12-25T07:58:59Z",
         "prerelease": false,
         "extra_tags": []
@@ -208,7 +193,6 @@
     {
         "version": "2.1.14",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-12-24T09:13:18Z",
         "prerelease": false,
         "extra_tags": []
@@ -216,7 +200,6 @@
     {
         "version": "2.1.13",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-12-15T10:17:32Z",
         "prerelease": false,
         "extra_tags": []
@@ -224,7 +207,6 @@
     {
         "version": "2.1.12",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-12-05T12:56:50Z",
         "prerelease": false,
         "extra_tags": []
@@ -232,7 +214,6 @@
     {
         "version": "2.1.11",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-12-05T06:38:27Z",
         "prerelease": false,
         "extra_tags": []
@@ -240,7 +221,6 @@
     {
         "version": "2.1.10",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-12-04T20:05:45Z",
         "prerelease": false,
         "extra_tags": []
@@ -248,7 +228,6 @@
     {
         "version": "2.1.9",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-11-30T19:31:43Z",
         "prerelease": false,
         "extra_tags": []
@@ -256,7 +235,6 @@
     {
         "version": "2.1.8",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-11-27T17:25:13Z",
         "prerelease": false,
         "extra_tags": []
@@ -264,7 +242,6 @@
     {
         "version": "2.1.7",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-07-29T16:38:28Z",
         "prerelease": false,
         "extra_tags": []
@@ -272,7 +249,6 @@
     {
         "version": "2.1.6",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-06-20T15:31:53Z",
         "prerelease": false,
         "extra_tags": []
@@ -280,7 +256,6 @@
     {
         "version": "2.1.5",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-06-04T13:17:50Z",
         "prerelease": false,
         "extra_tags": []
@@ -288,7 +263,6 @@
     {
         "version": "2.1.4",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-05-22T06:15:25Z",
         "prerelease": false,
         "extra_tags": []
@@ -296,7 +270,6 @@
     {
         "version": "2.1.3",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-05-21T21:29:36Z",
         "prerelease": false,
         "extra_tags": []
@@ -304,7 +277,6 @@
     {
         "version": "2.1.2",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-05-04T21:33:36Z",
         "prerelease": false,
         "extra_tags": []
@@ -312,7 +284,6 @@
     {
         "version": "2.1.1",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-04-29T08:58:52Z",
         "prerelease": false,
         "extra_tags": []
@@ -320,7 +291,6 @@
     {
         "version": "2.1.0-beta.2",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-04-03T13:39:13Z",
         "prerelease": true,
         "extra_tags": []
@@ -328,7 +298,6 @@
     {
         "version": "2.1.0-beta.1",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-03-16T15:32:41Z",
         "prerelease": true,
         "extra_tags": []
@@ -336,7 +305,6 @@
     {
         "version": "2.1.0-alpha.2",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-02-02T13:23:30Z",
         "prerelease": true,
         "extra_tags": []
@@ -344,7 +312,6 @@
     {
         "version": "2.1.0-alpha.1",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2021-12-02T15:41:09Z",
         "prerelease": true,
         "extra_tags": []
@@ -352,7 +319,6 @@
     {
         "version": "2.1.0",
         "php": "8.2.37",
-        "upgrade_patch": 1,
         "created": "2022-04-20T12:49:36Z",
         "prerelease": false,
         "extra_tags": []
@@ -360,7 +326,6 @@
     {
         "version": "2.0.26",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2022-11-27T17:52:28Z",
         "prerelease": false,
         "extra_tags": [
@@ -370,7 +335,6 @@
     {
         "version": "2.0.25",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2022-06-20T15:30:04Z",
         "prerelease": false,
         "extra_tags": []
@@ -378,7 +342,6 @@
     {
         "version": "2.0.24",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2022-06-04T12:48:28Z",
         "prerelease": false,
         "extra_tags": []
@@ -386,7 +349,6 @@
     {
         "version": "2.0.23",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2022-04-03T13:21:10Z",
         "prerelease": false,
         "extra_tags": []
@@ -394,7 +356,6 @@
     {
         "version": "2.0.22",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2022-03-23T09:39:37Z",
         "prerelease": false,
         "extra_tags": []
@@ -402,7 +363,6 @@
     {
         "version": "2.0.21",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2022-03-16T19:29:47Z",
         "prerelease": false,
         "extra_tags": []
@@ -410,7 +370,6 @@
     {
         "version": "2.0.20",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2022-03-16T15:04:23Z",
         "prerelease": false,
         "extra_tags": []
@@ -418,7 +377,6 @@
     {
         "version": "2.0.19",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2021-12-03T12:13:44Z",
         "prerelease": false,
         "extra_tags": []
@@ -426,7 +384,6 @@
     {
         "version": "2.0.18",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2021-12-02T15:09:48Z",
         "prerelease": false,
         "extra_tags": []
@@ -434,7 +391,6 @@
     {
         "version": "2.0.17",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2021-10-10T14:21:31Z",
         "prerelease": false,
         "extra_tags": []
@@ -442,7 +398,6 @@
     {
         "version": "2.0.16",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2021-05-03T09:24:24Z",
         "prerelease": false,
         "extra_tags": []
@@ -450,7 +405,6 @@
     {
         "version": "2.0.15",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2021-03-31T19:37:15Z",
         "prerelease": false,
         "extra_tags": []
@@ -458,7 +412,6 @@
     {
         "version": "2.0.14",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2021-03-29T12:48:11Z",
         "prerelease": false,
         "extra_tags": []
@@ -466,7 +419,6 @@
     {
         "version": "2.0.13",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2021-03-14T14:10:14Z",
         "prerelease": false,
         "extra_tags": []
@@ -474,7 +426,6 @@
     {
         "version": "2.0.12",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2021-03-11T08:59:42Z",
         "prerelease": false,
         "extra_tags": []
@@ -482,7 +433,6 @@
     {
         "version": "2.0.11",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2021-01-04T09:55:54Z",
         "prerelease": false,
         "extra_tags": []
@@ -490,7 +440,6 @@
     {
         "version": "2.0.10",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2020-10-24T19:05:05Z",
         "prerelease": false,
         "extra_tags": []
@@ -498,7 +447,6 @@
     {
         "version": "2.0.9",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2020-10-10T15:11:16Z",
         "prerelease": false,
         "extra_tags": []
@@ -506,7 +454,6 @@
     {
         "version": "2.0.8",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2020-10-03T17:45:28Z",
         "prerelease": false,
         "extra_tags": []
@@ -514,7 +461,6 @@
     {
         "version": "2.0.7",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2020-07-27T11:32:59Z",
         "prerelease": false,
         "extra_tags": []
@@ -522,7 +468,6 @@
     {
         "version": "2.0.6",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2020-06-18T13:35:13Z",
         "prerelease": false,
         "extra_tags": []
@@ -530,7 +475,6 @@
     {
         "version": "2.0.5",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2020-06-04T17:17:14Z",
         "prerelease": false,
         "extra_tags": []
@@ -538,7 +482,6 @@
     {
         "version": "2.0.4",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2020-05-18T15:10:32Z",
         "prerelease": false,
         "extra_tags": []
@@ -546,7 +489,6 @@
     {
         "version": "2.0.3",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2020-03-17T15:42:55Z",
         "prerelease": false,
         "extra_tags": []
@@ -554,7 +496,6 @@
     {
         "version": "2.0.2",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2020-02-01T19:54:28Z",
         "prerelease": false,
         "extra_tags": []
@@ -562,7 +503,6 @@
     {
         "version": "2.0.1",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2019-12-27T09:31:06Z",
         "prerelease": false,
         "extra_tags": []
@@ -570,7 +510,6 @@
     {
         "version": "2.0.0-beta.5",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2019-11-10T17:19:01Z",
         "prerelease": true,
         "extra_tags": []
@@ -578,7 +517,6 @@
     {
         "version": "2.0.0-beta.4",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2019-08-26T19:14:59Z",
         "prerelease": true,
         "extra_tags": []
@@ -586,7 +524,6 @@
     {
         "version": "2.0.0-beta.3",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2019-05-18T20:20:09Z",
         "prerelease": true,
         "extra_tags": []
@@ -594,7 +531,6 @@
     {
         "version": "2.0.0-beta.2",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2019-05-10T18:22:59Z",
         "prerelease": true,
         "extra_tags": []
@@ -602,7 +538,6 @@
     {
         "version": "2.0.0-beta.1",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2019-04-29T08:51:47Z",
         "prerelease": true,
         "extra_tags": []
@@ -610,7 +545,6 @@
     {
         "version": "2.0.0-alpha.5",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2019-03-09T17:23:48Z",
         "prerelease": true,
         "extra_tags": []
@@ -618,7 +552,6 @@
     {
         "version": "2.0.0-alpha.4",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2018-12-08T09:36:49Z",
         "prerelease": true,
         "extra_tags": []
@@ -626,7 +559,6 @@
     {
         "version": "2.0.0-alpha.3",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2018-10-11T16:05:11Z",
         "prerelease": true,
         "extra_tags": []
@@ -634,7 +566,6 @@
     {
         "version": "2.0.0-alpha.2",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2018-09-11T09:27:46Z",
         "prerelease": true,
         "extra_tags": []
@@ -642,7 +573,6 @@
     {
         "version": "2.0.0-alpha.1",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2018-08-12T16:29:28Z",
         "prerelease": true,
         "extra_tags": []
@@ -650,7 +580,6 @@
     {
         "version": "2.0.0",
         "php": "7.3",
-        "upgrade_patch": 1,
         "created": "2019-12-07T12:15:08Z",
         "prerelease": false,
         "extra_tags": []
@@ -658,7 +587,6 @@
     {
         "version": "1.7.20",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2022-06-04T13:14:43Z",
         "prerelease": false,
         "extra_tags": [
@@ -669,7 +597,6 @@
     {
         "version": "1.7.19",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2021-12-02T15:02:52Z",
         "prerelease": false,
         "extra_tags": []
@@ -677,7 +604,6 @@
     {
         "version": "1.7.18",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2021-03-10T14:17:50Z",
         "prerelease": false,
         "extra_tags": []
@@ -685,7 +611,6 @@
     {
         "version": "1.7.17",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2020-05-11T12:24:52Z",
         "prerelease": false,
         "extra_tags": []
@@ -693,7 +618,6 @@
     {
         "version": "1.7.16",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2019-12-07T11:41:12Z",
         "prerelease": false,
         "extra_tags": []
@@ -701,7 +625,6 @@
     {
         "version": "1.7.15",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2019-11-10T17:20:32Z",
         "prerelease": false,
         "extra_tags": []
@@ -709,7 +632,6 @@
     {
         "version": "1.7.14",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2019-04-29T08:34:24Z",
         "prerelease": false,
         "extra_tags": []
@@ -717,7 +639,6 @@
     {
         "version": "1.7.13",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2019-03-09T10:51:38Z",
         "prerelease": false,
         "extra_tags": []
@@ -725,7 +646,6 @@
     {
         "version": "1.7.12",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2018-12-07T21:23:39Z",
         "prerelease": false,
         "extra_tags": []
@@ -733,7 +653,6 @@
     {
         "version": "1.7.11",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2018-09-11T09:08:13Z",
         "prerelease": false,
         "extra_tags": []
@@ -741,7 +660,6 @@
     {
         "version": "1.7.10",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2018-08-12T08:00:12Z",
         "prerelease": false,
         "extra_tags": []
@@ -749,7 +667,6 @@
     {
         "version": "1.7.9",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2016-12-23T09:45:06Z",
         "prerelease": false,
         "extra_tags": []
@@ -757,7 +674,6 @@
     {
         "version": "1.7.8",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2016-09-23T13:20:43Z",
         "prerelease": false,
         "extra_tags": []
@@ -765,7 +681,6 @@
     {
         "version": "1.7.7",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2016-07-17T14:52:25Z",
         "prerelease": false,
         "extra_tags": []
@@ -773,7 +688,6 @@
     {
         "version": "1.7.6",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2016-06-20T20:16:18Z",
         "prerelease": false,
         "extra_tags": []
@@ -781,7 +695,6 @@
     {
         "version": "1.7.5",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2016-06-16T15:38:46Z",
         "prerelease": false,
         "extra_tags": []
@@ -789,7 +702,6 @@
     {
         "version": "1.7.4",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2016-03-02T19:53:12Z",
         "prerelease": false,
         "extra_tags": []
@@ -797,7 +709,6 @@
     {
         "version": "1.7.3",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2016-01-06T22:36:03Z",
         "prerelease": false,
         "extra_tags": []
@@ -805,7 +716,6 @@
     {
         "version": "1.7.2",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2015-08-17T08:24:14Z",
         "prerelease": false,
         "extra_tags": []
@@ -813,7 +723,6 @@
     {
         "version": "1.7.1",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2015-07-13T21:29:22Z",
         "prerelease": false,
         "extra_tags": []
@@ -821,7 +730,6 @@
     {
         "version": "1.7.0",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2015-07-11T13:21:58Z",
         "prerelease": false,
         "extra_tags": []
@@ -829,7 +737,6 @@
     {
         "version": "1.6.2",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2014-12-21T08:19:33Z",
         "prerelease": false,
         "extra_tags": [
@@ -839,7 +746,6 @@
     {
         "version": "1.6.1",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2014-11-09T17:51:50Z",
         "prerelease": false,
         "extra_tags": []
@@ -847,7 +753,6 @@
     {
         "version": "1.6.0",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2014-10-12T16:33:24Z",
         "prerelease": false,
         "extra_tags": []
@@ -855,7 +760,6 @@
     {
         "version": "1.5.3",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2014-05-02T22:16:11Z",
         "prerelease": false,
         "extra_tags": [
@@ -865,7 +769,6 @@
     {
         "version": "1.5.2",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2014-02-09T19:58:11Z",
         "prerelease": false,
         "extra_tags": []
@@ -873,7 +776,6 @@
     {
         "version": "1.5.1",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2013-12-01T21:30:35Z",
         "prerelease": false,
         "extra_tags": []
@@ -881,7 +783,6 @@
     {
         "version": "1.5.0",
         "php": "7.0",
-        "upgrade_patch": 1,
         "created": "2013-11-09T18:17:46Z",
         "prerelease": false,
         "extra_tags": []
@@ -889,7 +790,6 @@
     {
         "version": "1.4.6",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2014-02-09T19:31:58Z",
         "prerelease": false,
         "extra_tags": [
@@ -899,7 +799,6 @@
     {
         "version": "1.4.5",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2013-12-02T21:38:57Z",
         "prerelease": false,
         "extra_tags": []
@@ -907,7 +806,6 @@
     {
         "version": "1.4.4",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2013-11-09T17:48:43Z",
         "prerelease": false,
         "extra_tags": []
@@ -915,7 +813,6 @@
     {
         "version": "1.4.3",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2013-06-26T07:09:51Z",
         "prerelease": false,
         "extra_tags": []
@@ -923,7 +820,6 @@
     {
         "version": "1.4.2",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2013-06-23T09:21:00Z",
         "prerelease": false,
         "extra_tags": []
@@ -931,7 +827,6 @@
     {
         "version": "1.4.1",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2013-03-27T08:35:49Z",
         "prerelease": false,
         "extra_tags": []
@@ -939,7 +834,6 @@
     {
         "version": "1.4.0",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2013-03-06T21:10:46Z",
         "prerelease": false,
         "extra_tags": []
@@ -947,7 +841,6 @@
     {
         "version": "1.3.2",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2012-10-20T19:32:36Z",
         "prerelease": false,
         "extra_tags": [
@@ -957,7 +850,6 @@
     {
         "version": "1.3.1",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2012-08-31T13:29:48Z",
         "prerelease": false,
         "extra_tags": []
@@ -965,7 +857,6 @@
     {
         "version": "1.3.0",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2012-06-04T10:15:43Z",
         "prerelease": false,
         "extra_tags": []
@@ -973,7 +864,6 @@
     {
         "version": "1.2.7",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2012-02-13T10:24:06Z",
         "prerelease": false,
         "extra_tags": [
@@ -983,7 +873,6 @@
     {
         "version": "1.2.6",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2011-12-23T15:26:02Z",
         "prerelease": false,
         "extra_tags": []
@@ -991,7 +880,6 @@
     {
         "version": "1.2.5",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2011-12-05T08:44:54Z",
         "prerelease": false,
         "extra_tags": []
@@ -999,7 +887,6 @@
     {
         "version": "1.2.4",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2011-10-30T09:09:58Z",
         "prerelease": false,
         "extra_tags": []
@@ -1007,7 +894,6 @@
     {
         "version": "1.2.3",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2011-08-04T19:19:24Z",
         "prerelease": false,
         "extra_tags": []
@@ -1015,7 +901,6 @@
     {
         "version": "1.2.2",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2011-08-04T14:59:44Z",
         "prerelease": false,
         "extra_tags": []
@@ -1023,7 +908,6 @@
     {
         "version": "1.2.1",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2011-06-13T09:14:59Z",
         "prerelease": false,
         "extra_tags": []
@@ -1031,7 +915,6 @@
     {
         "version": "1.2.0",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2011-06-06T21:08:09Z",
         "prerelease": false,
         "extra_tags": []
@@ -1039,7 +922,6 @@
     {
         "version": "1.1.2",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2011-04-11T14:28:31Z",
         "prerelease": false,
         "extra_tags": [
@@ -1049,7 +931,6 @@
     {
         "version": "1.1.1",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2011-03-05T14:06:02Z",
         "prerelease": false,
         "extra_tags": []
@@ -1057,7 +938,6 @@
     {
         "version": "1.1.0",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2011-02-28T10:06:22Z",
         "prerelease": false,
         "extra_tags": []
@@ -1065,7 +945,6 @@
     {
         "version": "1.0.6",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2010-12-06T13:08:28Z",
         "prerelease": false,
         "extra_tags": [
@@ -1075,7 +954,6 @@
     {
         "version": "1.0.5",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2010-11-06T12:26:17Z",
         "prerelease": false,
         "extra_tags": []
@@ -1083,7 +961,6 @@
     {
         "version": "1.0.4",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2010-10-08T12:47:13Z",
         "prerelease": false,
         "extra_tags": []
@@ -1091,7 +968,6 @@
     {
         "version": "1.0.3",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2010-09-27T16:53:31Z",
         "prerelease": false,
         "extra_tags": []
@@ -1099,7 +975,6 @@
     {
         "version": "1.0.2",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2010-09-14T16:07:31Z",
         "prerelease": false,
         "extra_tags": []
@@ -1107,7 +982,6 @@
     {
         "version": "1.0.1",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2010-08-30T08:12:24Z",
         "prerelease": false,
         "extra_tags": []
@@ -1115,7 +989,6 @@
     {
         "version": "1.0.0",
         "php": "5.2",
-        "upgrade_patch": 1,
         "created": "2010-08-25T16:09:28Z",
         "prerelease": false,
         "extra_tags": []
