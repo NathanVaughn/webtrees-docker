@@ -76,14 +76,22 @@
         "extra_tags": []
     },
     {
+        "version": "2.1.29",
+        "php": "8.2.37",
+        "upgrade_patch": 2,
+        "created": "2026-12-31T12:37:40Z",
+        "prerelease": false,
+        "extra_tags": [
+            "2.1"
+        ]
+    },
+    {
         "version": "2.1.28",
         "php": "8.2.37",
         "upgrade_patch": 2,
         "created": "2026-12-26T21:58:21Z",
         "prerelease": false,
-        "extra_tags": [
-            "2.1"
-        ]
+        "extra_tags": []
     },
     {
         "version": "2.1.27",
